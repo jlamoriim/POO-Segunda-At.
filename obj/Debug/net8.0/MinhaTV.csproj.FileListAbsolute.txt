@@ -1,0 +1,15 @@
+/workspaces/POO-Segunda-At./bin/Debug/net8.0/MinhaTV
+/workspaces/POO-Segunda-At./bin/Debug/net8.0/MinhaTV.deps.json
+/workspaces/POO-Segunda-At./bin/Debug/net8.0/MinhaTV.runtimeconfig.json
+/workspaces/POO-Segunda-At./bin/Debug/net8.0/MinhaTV.dll
+/workspaces/POO-Segunda-At./bin/Debug/net8.0/MinhaTV.pdb
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/MinhaTV.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/MinhaTV.AssemblyInfoInputs.cache
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/MinhaTV.AssemblyInfo.cs
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/MinhaTV.csproj.CoreCompileInputs.cache
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/MinhaTV.sourcelink.json
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/MinhaTV.dll
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/refint/MinhaTV.dll
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/MinhaTV.pdb
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/MinhaTV.genruntimeconfig.cache
+/workspaces/POO-Segunda-At./obj/Debug/net8.0/ref/MinhaTV.dll
